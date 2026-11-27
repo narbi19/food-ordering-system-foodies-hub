@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Responsive FOODIES'HUB food ordering and restaurant management prototype.">
+  <title>FOODIES'HUB</title>
+  <link rel="stylesheet" href="prototype.css">
+</head>
+<body>
+  <header id="head">
+    <h1>FOODIES'HUB</h1>
+    <nav id="link" aria-label="Main navigation">
+      <a href="#login" data-view="login">Home</a>
+      <a href="#about" data-action="about">About Us</a>
+      <a href="#feedback" data-action="customer-feedback">Feedback</a>
+      <a href="#booking" data-action="customer-booking">Booking</a>
+      <a href="#login" data-view="login">Account</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="login" class="view">
+      <div id="create">
+        <p id="message" aria-live="polite"></p>
+        <form id="login-form">
+          <table>
+            <caption id="ava">Log In</caption>
+            <tr><td><label for="name">Username:</label></td><td><input class="boo" id="name" name="name" placeholder="Enter username" required></td></tr>
+            <tr><td><label for="password">Password:</label></td><td><input class="boo" id="password" name="password" type="password" placeholder="Demo password" required></td></tr>
+          </table>
+          <input id="sub" type="submit" value="Log In">
+          <p>Don't you have any account? <a href="#signup" data-view="signup">Sign Up</a></p>
+        </form>
+        <p><strong>Try the prototype:</strong> choose a demo account below.</p>
+        <div class="demo-buttons">
+          <button type="button" data-login="customer">Member demo</button>
+          <button type="button" data-login="owner">Restaurant owner demo</button>
+          <button type="button" data-login="admin">Admin demo</button>
+        </div>
+        <p class="prototype-note">This is a static UI prototype. Demo actions use sample data and do not connect to a real account or database.</p>
+      </div>
+    </section>
+
+    <section id="signup" class="view" hidden>
+      <div id="create">
+        <form id="signup-form">
+          <table>
+            <caption id="ava">Sign Up</caption>
+            <tr><td><label for="signup-name">Username:</label></td><td><input class="boo" id="signup-name" name="name" required></td></tr>
+            <tr><td><label for="signup-phone">Phone Number:</label></td><td><input class="boo" id="signup-phone" name="phone" type="tel" required></td></tr>
+            <tr><td><label for="signup-email">Email:</label></td><td><input class="boo" id="signup-email" name="email" type="email" required></td></tr>
+            <tr><td><label for="signup-password">Password:</label></td><td><input class="boo" id="signup-password" name="password" type="password" required></td></tr>
+          </table>
+          <input id="sub" type="submit" value="Sign Up">
+          <p><a href="#login" data-view="login">Back to Log In</a></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="user-view" class="view" hidden>
+      <h2>Welcome to FOODIES'HUB</h2>
+      <nav class="section-links" aria-label="Member navigation">
+        <a href="#restaurants">Home</a><a href="#customer-feedback" data-action="customer-feedback">Feedback</a><a href="#customer-booking" data-action="customer-booking">Booking</a><a href="#login" data-action="logout">Account / Log Out</a>
+      </nav>
+      <div id="home">
+        <img src="Photos/latekuu.gif" width="300" alt="FOODIES'HUB welcome">
+        <p>We intend to save time for ordering breakfast, snacks and drinks from UCSY's canteen. We are ready to give the best service for you. Let us help you avoid wasting your precious time.</p>
+        <p>Harmut will serve the best for you.</p>
+      </div>
+      <div id="restaurants">
+        <h2>Restaurants of FOODIES'HUB</h2>
+        <div id="showRes">
+          <article class="restaurant">
+            <h3>Green Garden Kitchen</h3><p>Operating Hour: 7:00 AM – 6:00 PM</p><p>Phone Number: Demo contact</p>
+            <button type="button" data-action="restaurant" data-id="green">Go to Menu</button>
+          </article>
+          <article class="restaurant">
+            <h3>Little Seoul</h3><p>Operating Hour: 9:00 AM – 7:00 PM</p><p>Phone Number: Demo contact</p>
+            <button type="button" data-action="restaurant" data-id="seoul">Go to Menu</button>
+          </article>
+          <article class="restaurant">
+            <h3>Daily Grind Café</h3><p>Operating Hour: 8:00 AM – 5:00 PM</p><p>Phone Number: Demo contact</p>
+            <button type="button" data-action="restaurant" data-id="cafe">Go to Menu</button>
+          </article>
+        </div>
+      </div>
+      <div id="restaurant-menu" hidden>
+        <h2 id="menu-title"></h2>
+        <button type="button" data-action="back-restaurants">Back to Restaurants</button>
+        <div id="menu-items"></div>
+        <h3>Your order</h3><div id="cart-items">No items selected.</div>
+        <button type="button" data-action="place-order">Place Demo Order</button>
+      </div>
+      <div id="customer-booking" hidden>
+        <h2>Booking</h2>
+        <form data-form="booking"><label>Full Name <input name="name" required></label><label>Phone Number <input name="phone" required></label><label>Celebrate Date <input name="date" type="date" required></label><label>Description <textarea name="description"></textarea></label><label>Predicted Amount <input name="amount" type="number" min="0"></label><button type="submit">Send Booking Request</button></form>
+      </div>
+      <div id="customer-feedback" hidden>
+        <h2>Feedback</h2>
+        <form data-form="feedback"><label>Restaurant <select name="restaurant"><option>Green Garden Kitchen</option><option>Little Seoul</option><option>Daily Grind Café</option></select></label><label>Your feedback <textarea name="feedback" required></textarea></label><button type="submit">Send Feedback</button></form>
+      </div>
+    </section>
+
+    <section id="owner-view" class="view" hidden>
+      <div id="owner-head"><h1>FOODIES'HUB</h1><h2>Green Garden Kitchen</h2><a href="#login" data-action="logout">Log Out</a></div>
+      <div id="controlButton">
+        <div><a class="links" href="#orders">Confirm Orders</a></div><div><a class="links" href="#booking">Confirm Bookings</a></div>
+        <div><a class="links" href="#processing">To Deliver Orders</a></div><div><a class="links" href="#newItems">Add New Menus</a></div>
+        <div><a class="links" href="#feedback">Feedback</a></div><div><a class="links" href="#promotions">Promotion</a></div>
+        <div><a class="links" href="#salesOverview">Sales Overview</a></div><div><a class="links" href="#myOrders">My Orders</a></div>
+        <div><a class="links" href="#myMenus">My Menus</a></div><div><a class="links" href="#sendMessage">Send Message to Admin</a></div>
+      </div>
+      <section id="orders"><h2>To Confirm Orders</h2><div id="pending-orders"></div></section>
+      <section id="booking"><h2>To Confirm Booking</h2><div id="pending-bookings"></div></section>
+      <section id="processing"><h2>Processing Orders and Bookings</h2><div id="processing-orders"></div></section>
+      <section id="newItems"><h2>To Add New Items</h2><form data-form="owner-menu"><label>Menu Name <input name="name" required></label><label>Price <input name="price" type="number" min="1" required></label><label>Category <select name="category"><option>Breakfast</option><option>Lunch</option><option>Snack</option><option>Drink</option></select></label><button type="submit">Add Item</button></form></section>
+      <section id="myMenus"><h2>My Menus</h2><div id="owner-menu"></div></section>
+      <section id="feedback"><h2>My Restaurant Feedbacks</h2><p>“Quick service and delicious food.” — Demo customer</p><p>“The tea leaf salad was excellent.” — Demo customer</p></section>
+      <section id="promotions"><h2>My Promotions</h2><div id="owner-promotions"></div><form data-form="owner-promotion"><label>Promotion Header <input name="header" required></label><label>Promotion Detail <textarea name="detail"></textarea></label><label>Due Date <input name="due_date" type="date"></label><button type="submit">Add Promotion</button></form></section>
+      <section id="salesOverview"><h2>Sales Overview</h2><h3>Annual Sales</h3><p>2026 — 18,420,000 MMK</p><h3>Monthly Sales</h3><p>November — 1,840,000 MMK</p><h3>Weekly Sales</h3><p>This week — 428,500 MMK</p><h3>Daily Sales</h3><p>Today — 186,500 MMK</p><h3>Top selling items this week</h3><p>Mohinga · Tea Leaf Salad · Coconut Noodle Soup</p></section>
+      <section id="myOrders"><h2>My Orders</h2><p>Recent completed orders are shown here in the application.</p></section>
+      <section id="sendMessage"><h2>Send Message to Admin</h2><form data-form="owner-message"><label>Type Here <textarea name="message" required></textarea></label><button type="submit">Send</button></form></section>
+    </section>
+
+    <section id="admin-view" class="view" hidden>
+      <h1>FOODIES'HUB Admin</h1><a href="#login" data-action="logout">Log Out</a>
+      <div id="btn"><button type="button" data-action="admin-section" data-target="admin-home">FOODIES'HUB</button><button type="button" data-action="admin-section" data-target="admin-restaurants">View Restaurants</button><button type="button" data-action="admin-section" data-target="admin-members">View Member</button><button type="button" data-action="admin-section" data-target="admin-add-restaurant">Add New Restaurant</button><button type="button" data-action="admin-section" data-target="admin-ads">View Ads</button><button type="button" data-action="admin-section" data-target="admin-add-ad">Add New Ads</button><button type="button" data-action="admin-section" data-target="admin-messages">Messages</button></div>
+      <section id="admin-home"><h2>FOODIES'HUB</h2><p>Total Restaurant Count: <span id="restaurant-count">3</span></p><p>Total User Count: 1,284</p><p>Monthly advertisement income: 485,000 MMK</p></section>
+      <section id="admin-restaurants"><h2>Restaurants of FOODIES'HUB</h2><div id="admin-restaurant-list"></div></section>
+      <section id="admin-members"><h2>Members of FOODIES'HUB</h2><table><thead><tr><th>Member</th><th>Email</th><th>Orders</th><th>Using amount</th></tr></thead><tbody><tr><td>May Thiri</td><td>may.thiri@example.test</td><td>18</td><td>126,500 MMK</td></tr><tr><td>Ko Zaw</td><td>ko.zaw@example.test</td><td>12</td><td>98,400 MMK</td></tr></tbody></table></section>
+      <section id="admin-add-restaurant"><h2>Add New Restaurant</h2><form data-form="admin-restaurant"><label>Restaurant Name <input name="name" required></label><label>Operating Hours <input name="hours"></label><label>Owner Name <input name="owner" required></label><button type="submit">Create</button></form></section>
+      <section id="admin-ads"><h2>Advertisements</h2><div id="ad-list"></div></section>
+      <section id="admin-add-ad"><h2>Add New Ads</h2><form data-form="admin-ad"><label>Advertisement Header <input name="header" required></label><label>Advertisement Body <textarea name="body"></textarea></label><label>Advertisement Profit <input name="profit" type="number" min="0"></label><label>Due Date <input name="due_date" type="date"></label><button type="submit">Add</button></form></section>
+      <section id="admin-messages"><h2>Messages From Customers</h2><p>Menu update request — Green Garden Kitchen</p><p>Customer feedback — Demo member</p></section>
+      <section id="admin-restaurant-details" hidden><h2>Restaurant Details</h2><p>Owner information, menu, orders, bookings, feedback, promotions, and sales overview.</p></section>
+    </section>
+    <p class="prototype-note">Static prototype only — sample content and actions do not create real orders, bookings, users, ads, or database changes.</p>
+  </main>
+  <script src="prototype.js"></script>
+</body>
+</html>

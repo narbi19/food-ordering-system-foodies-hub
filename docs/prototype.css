@@ -1,0 +1,323 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 18px;
+  color: #1b6783;
+  background: #f3f6f5;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+h1 {
+  color: #fff;
+}
+
+h2, h3, h4, label {
+  color: #1b6783;
+}
+
+a {
+  color: #1b6783;
+}
+
+button, input, select, textarea {
+  max-width: 100%;
+  font: inherit;
+}
+
+button, input[type="submit"] {
+  min-height: 34px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  background: #1b6783;
+  cursor: pointer;
+}
+
+button:hover, input[type="submit"]:hover {
+  background: #26a299;
+}
+
+input:not([type="submit"]), select, textarea {
+  min-height: 30px;
+  max-width: 100%;
+  padding: 5px 8px;
+  border: 1px solid #c8d5d4;
+  border-radius: 6px;
+  color: #1b6783;
+}
+
+textarea {
+  vertical-align: middle;
+}
+
+#head {
+  position: sticky;
+  z-index: 4;
+  top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: -18px -18px 22px;
+  padding: 10px 20px;
+  background: #26a299;
+}
+
+#head h1 {
+  margin: 0;
+  padding: 0;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+#link {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+}
+
+#link a {
+  color: #fff;
+  text-decoration: none;
+}
+
+#link a:hover {
+  color: #e4f0ed;
+}
+
+main {
+  width: min(100%, 1200px);
+  margin: 0 auto;
+}
+
+.view > section,
+.view > #home,
+.view > #restaurants,
+.view > #restaurant-menu,
+.view > #customer-booking,
+.view > #customer-feedback,
+#owner-view > section,
+#admin-view > section {
+  margin: 18px 0;
+  padding: 16px;
+  border: 1px solid #d5e0dc;
+  border-radius: 9px;
+  background: #fff;
+}
+
+#create {
+  width: min(100%, 430px);
+  height: auto;
+  margin: 35px auto;
+  padding: 20px;
+  border: 1px solid #1b6783;
+  border-radius: 10px;
+  background: #d9e7e4;
+  line-height: 1.6;
+}
+
+#create table {
+  margin: 0 auto;
+}
+
+#create td {
+  padding: 6px;
+  border: 0;
+}
+
+#create .boo {
+  width: 100%;
+  margin: 0;
+}
+
+#ava {
+  padding-bottom: 12px;
+  color: #1b6783;
+  font-size: 28px;
+}
+
+#sub {
+  display: block;
+  width: 100%;
+  margin: 12px auto;
+  border-radius: 8px;
+}
+
+.demo-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.prototype-note {
+  margin: 14px 0;
+  padding: 10px;
+  border-left: 3px solid #e6a16e;
+  color: #536c70;
+  background: #f4f4ef;
+  font: 13px/1.5 Arial, sans-serif;
+}
+
+.section-links, #controlButton, #btn {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 18px;
+}
+
+.section-links a, #controlButton .links {
+  display: inline-block;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: #1b6783;
+  background: #e8f1ee;
+  text-decoration: none;
+}
+
+#showRes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.restaurant {
+  padding: 13px;
+  border: 1px solid #d5e0dc;
+  border-radius: 8px;
+}
+
+.restaurant h3 {
+  margin-top: 0;
+}
+
+#home {
+  max-width: 850px;
+}
+
+#home img {
+  max-width: 100%;
+  height: auto;
+}
+
+#restaurant-menu .menu-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #d5e0dc;
+}
+
+#owner-head h1 {
+  margin: 0 0 8px;
+  color: #26a299;
+}
+
+#owner-head h2 {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+#admin-view table, #owner-view table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#admin-view th, #admin-view td, #owner-view th, #owner-view td {
+  padding: 8px;
+  border: 1px solid #d5e0dc;
+  text-align: left;
+}
+
+#admin-view th, #owner-view th {
+  background: #e8f1ee;
+}
+
+#admin-view form label, #owner-view form label, #user-view form label {
+  display: block;
+  margin: 9px 0;
+}
+
+#admin-view form label input, #owner-view form label input,
+#user-view form label input, #admin-view form label select,
+#owner-view form label select {
+  display: block;
+  width: min(100%, 380px);
+  margin-top: 4px;
+}
+
+.demo-order, .demo-booking, .demo-menu {
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #d5e0dc;
+  border-radius: 7px;
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 10px;
+    overflow-x: hidden;
+  }
+
+  #head {
+    position: static;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 7px;
+    margin: -10px -10px 14px;
+    padding: 10px 13px;
+  }
+
+  #head h1 {
+    font-size: 25px;
+  }
+
+  #link {
+    gap: 8px 14px;
+  }
+
+  #create {
+    margin: 18px auto;
+    padding: 12px;
+  }
+
+  #create table,
+  #create tbody {
+    display: block;
+    width: 100%;
+  }
+
+  #create tr {
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  #create td {
+    display: block;
+    width: 100%;
+    padding: 3px;
+  }
+
+  #controlButton .links, .section-links a {
+    padding: 7px;
+    font-size: 13px;
+  }
+
+  .menu-item {
+    align-items: flex-start !important;
+  }
+
+  #admin-view table, #owner-view table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

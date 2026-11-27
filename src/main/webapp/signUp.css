@@ -1,0 +1,93 @@
+@charset "ISO-8859-1";
+*{
+	font-family: Georgia;
+	color: #1b6783;
+}
+#head{
+	background-color: #26a299;
+	margin-top: -167px;
+	position:fixed;
+	width: 100%;
+	
+}
+
+h1{
+	padding-top: 10px;
+	font-family: Georgia;
+	color: white;
+	margin-left: 10px;
+}
+#link{
+	float: right;
+	margin-top: -50px;
+	font-size: 20px;
+}
+#li{
+	float: right;
+	text-decoration: none;
+	padding-left: 20px;
+	margin-right: 20px;
+	color: white;
+}
+#li:hover{
+	color: #1b6783  ;
+}
+#lii:hover{
+	color: #1b6783  ;
+}
+
+
+#create{
+	background-color: #d9d9d9;
+	padding-top: 20px;
+	margin-top: 150px;
+	border: 1px solid #1b6783;
+	border-radius: 10px;
+	width:350px;
+	height: 360px;
+	line-height: 50px;
+	padding-left: 30px;
+	padding-right: 30px;
+	margin-left: 35%;
+	margin-bottom: 40px;
+	font-size: 18px;
+}
+#ava{
+	font-size: 30px;
+	text-align: center;
+	padding-bottom: 15px;
+}
+.boo{
+	border: none;
+	border-radius: 8px;
+	height: 25px;
+	margin-left: 20px;
+	color: #1b6783;
+}
+.boo:hover{
+	border: none;
+	border-radius: 8px;
+}
+#sub{
+	border: none;
+	background-color: #1b6783;
+	color: white;
+	border-radius: 17px;
+	width: 80px;
+	height: 30px;
+	font-size: 15px;
+	margin-left: 230px;
+	margin-top: 10px;
+}
+#sub:hover{
+	background-color:#26a299 ;
+}
+
+
+#com{
+	font-size: 30px;
+	margin-left: 1000px;
+	padding-bottom: 3px;
+	font-weight: bold;
+	opacity: 60%;
+}
