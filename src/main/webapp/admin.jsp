@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="${pageContext.request.contextPath}/app.css">
 <title>Admin Index Page</title>
 </head>
-<body>
+<body class="admin-dashboard">
 	<div id="btn">
 		<button>FOODIES'HUB</button>
 		<button>View Restaurants</button>

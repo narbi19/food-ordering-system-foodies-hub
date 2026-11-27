@@ -40,6 +40,7 @@ function notify(message) {
 }
 
 function enterDemo(role) {
+  document.body.dataset.demoRole = role;
   if (role === "admin") openAdminSection("admin-home");
   showView(role === "admin" ? "admin-view" : role === "owner" ? "owner-view" : "user-view");
 }
@@ -122,7 +123,10 @@ document.addEventListener("click", event => {
   if (!button) return;
   const { action, id, index, target } = button.dataset;
 
-  if (action === "logout") showView("login");
+  if (action === "logout") {
+    delete document.body.dataset.demoRole;
+    showView("login");
+  }
   else if (action === "about") notify("FOODIES'HUB helps UCSY members find canteen food and gives restaurants tools to manage orders, bookings, menus, and promotions.");
   else if (action === "restaurant") renderMenu(id);
   else if (action === "back-restaurants") {

@@ -182,6 +182,48 @@ main {
   text-decoration: none;
 }
 
+body[data-demo-role="owner"] main,
+body[data-demo-role="admin"] main {
+  width: calc(100% - 270px);
+  margin: 0 20px 0 250px;
+}
+
+body[data-demo-role="owner"] #controlButton,
+body[data-demo-role="admin"] #btn {
+  position: fixed;
+  z-index: 3;
+  top: 82px;
+  bottom: 18px;
+  left: 18px;
+  display: flex;
+  width: 220px;
+  margin: 0;
+  padding: 12px;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: 8px;
+  overflow-y: auto;
+  border-radius: 9px;
+  background: #26a299;
+}
+
+body[data-demo-role="owner"] #controlButton > div {
+  width: 100%;
+}
+
+body[data-demo-role="owner"] #controlButton .links,
+body[data-demo-role="admin"] #btn button {
+  display: block;
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 6px;
+  color: #1b6783;
+  background: #fff;
+  text-align: left;
+  text-decoration: none;
+}
+
 #showRes {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -265,6 +307,34 @@ main {
   body {
     padding: 10px;
     overflow-x: hidden;
+  }
+
+  body[data-demo-role="owner"] main,
+  body[data-demo-role="admin"] main {
+    width: 100%;
+    margin: 0;
+  }
+
+  body[data-demo-role="owner"] #controlButton,
+  body[data-demo-role="admin"] #btn {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 12px 0 18px;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  body[data-demo-role="owner"] #controlButton > div {
+    width: auto;
+    max-width: 100%;
+    flex: 1 1 145px;
+  }
+
+  body[data-demo-role="admin"] #btn button {
+    width: auto;
+    max-width: 100%;
+    flex: 1 1 145px;
   }
 
   #head {

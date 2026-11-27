@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="${pageContext.request.contextPath}/app.css">
 <title>Owner Index Page</title>
 </head>
-<body>
+<body class="owner-dashboard">
 	<div id="head">
 		<h1>FOODIES'HUB</h1>
 		<h2>${RestaurantName}</h2>

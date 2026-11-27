@@ -1,10 +1,119 @@
 /* Responsive layout adjustments for the existing FOODIES'HUB JSP pages. */
+body.admin-dashboard,
+body.admin-restaurant-dashboard,
+body.owner-dashboard {
+  margin: 0;
+  padding: 20px;
+  color: #1b6783;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f7faf9;
+}
+
+body.admin-dashboard,
+body.admin-restaurant-dashboard {
+  padding-left: 270px;
+}
+
+body.admin-dashboard #btn,
+body.admin-restaurant-dashboard #btn,
+body.owner-dashboard #controlButton {
+  position: fixed;
+  z-index: 10;
+  top: 20px;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  width: 225px;
+  margin: 0;
+  padding: 12px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  overflow-y: auto;
+  border: 0;
+  border-radius: 12px;
+  background: #26a299;
+}
+
+body.admin-dashboard #btn button,
+body.admin-restaurant-dashboard #btn button,
+body.owner-dashboard #controlButton .links {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 7px;
+  color: #1b6783;
+  background: #fff;
+  text-align: left;
+  text-decoration: none;
+}
+
+body.owner-dashboard #head {
+  position: static;
+  width: auto;
+  margin: 0 0 16px 250px;
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: #26a299;
+}
+
+body.owner-dashboard #head h1,
+body.owner-dashboard #head h2 {
+  margin: 0;
+  color: #fff;
+}
+
+body.owner-dashboard #main {
+  width: calc(100% - 250px);
+  margin: 0 0 0 250px;
+}
+
 @media (max-width: 760px) {
   body {
     max-width: 100%;
     margin: 0;
     padding: 10px;
     overflow-x: hidden;
+  }
+
+  body.admin-dashboard,
+  body.admin-restaurant-dashboard,
+  body.owner-dashboard {
+    margin: 0;
+    padding: 10px;
+  }
+
+  body.admin-dashboard #btn,
+  body.admin-restaurant-dashboard #btn,
+  body.owner-dashboard #controlButton {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0 0 16px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  body.admin-dashboard #btn button,
+  body.admin-restaurant-dashboard #btn button,
+  body.owner-dashboard #controlButton > div {
+    width: auto;
+    max-width: 100%;
+    flex: 1 1 145px;
+  }
+
+  body.owner-dashboard #head {
+    position: static;
+    width: auto;
+    margin: 0 0 16px;
+    padding: 8px 12px;
+  }
+
+  body.owner-dashboard #main {
+    width: 100%;
+    margin: 0;
   }
 
   #head {
